@@ -6,7 +6,7 @@ Methodology layer for the ASK family of projects.
 
 This repo carries the cross-project method for designing systems that build systems: doctrine, topology, lineage, source-of-truth structure, and worked-example explanations at method altitude.
 
-It does not carry execution-protocol assets. Those live in [`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface) — `AGENTS.md` rules, templates, prompts, project-instantiation workflow, and worked-example workflow notes.
+[`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface) owns the shared execution protocol, templates, prompts, project-instantiation workflow, and worked-example workflow notes. For local execution, method-ASK resolves the shared rules in [`AGENTS.md`](AGENTS.md) and installs the [handoff and transcript procedure](protocol/procedures/handoffs-and-transcripts.md) from the same owner pin.
 
 ## Layer relationship
 
