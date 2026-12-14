@@ -361,7 +361,9 @@ This document is the first move toward making the method legible as itself. Befo
 
 The recursive shape: this document applies the method to itself. It is an architecture-attempt-before-prototype for the methodology layer. It is a synthesis-attempt-against-concrete-example (the concrete example being **pipeline**). It carries a self-superseding clause. The method's own articulation respects the method's own discipline.
 
-## Worked Example: asset-pipeline-ASK
+<a name="worked-example-asset-pipeline-ask"></a>
+
+## Worked Example: pipeline
 
 The history of **pipeline** shows the method in practice.
 
