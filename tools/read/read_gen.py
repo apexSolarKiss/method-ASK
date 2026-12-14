@@ -166,6 +166,32 @@ def new_md():
     return MarkdownIt("commonmark", {"html": True}).use(gfm_plugin).use(anchors_plugin, min_level=1, max_level=6)
 
 
+def bookmark_alias(path, tokens):
+    """Consume exactly one standalone legacy bookmark before its renamed heading.
+
+    The named anchor is for GitHub. The reader creates its own id from
+    this fixed mapping and never emits author-supplied HTML for the bookmark.
+    Everything else continues through the normal raw HTML checks.
+    """
+    targets = {
+        "examples/asset-pipeline-ASK.md": ("asset-pipeline-ask", "pipeline", "h1"),
+        "docs/method.md": ("worked-example-asset-pipeline-ask", "worked-example-pipeline", "h2"),
+    }
+    if path not in targets:
+        return set()
+    old, new, tag = targets[path]
+    for i, heading in enumerate(tokens):
+        if (i >= 3 and heading.type == "heading_open" and not heading.level
+                and heading.tag == tag and heading.attrGet("id") == new
+                and [t.type for t in tokens[i-3:i]] == ["paragraph_open", "inline", "paragraph_close"]
+                and tokens[i-2].content == '<a name="%s"></a>' % old
+                and not any(t.attrGet("id") == old for t in tokens if t.type == "heading_open")):
+            heading.meta["bookmark"] = old
+            del tokens[i-3:i]
+            return {old}
+    return set()
+
+
 def plain_text(inline_token):
     return "".join(c.content for c in (inline_token.children or []) if c.type in ("text", "code_inline"))
 
@@ -238,7 +264,8 @@ class Tree:
         """Heading ids of a Markdown file, as the pinned renderer (and GitHub's rendered HTML) assigns them."""
         if repo_path not in self._ids:
             tokens = new_md().parse(self.read_bytes(repo_path).decode("utf-8"), {})
-            self._ids[repo_path] = {t.attrGet("id") for t in tokens if t.type == "heading_open"}
+            ids = bookmark_alias(repo_path, tokens)
+            self._ids[repo_path] = ids | {t.attrGet("id") for t in tokens if t.type == "heading_open"}
         return self._ids[repo_path]
 
     def site_path(self, repo_path):
@@ -996,6 +1023,7 @@ def render_body(tree, doc_path, page):
     md = renderer_for(new_md())
     env = {}
     tokens = md.parse(tree.read_bytes(doc_path).decode("utf-8"), env)
+    aliases = bookmark_alias(doc_path, tokens)
     findings = structure_problems(tokens)
     classify_passages(tree, doc_path, tokens, findings)
     classify_blocks(tree, doc_path, tokens, findings)
@@ -1014,6 +1042,11 @@ def render_body(tree, doc_path, page):
         if tok.type == "heading_open":
             level = tok.meta["level"]
             heading_html = md.renderer.render(tokens[start:end], md.options, env)
+            if "bookmark" in tok.meta:
+                # Keep the heading's own id and table of contents on the new slug.
+                start_tag, content = heading_html.split(">", 1)
+                heading_html = '%s><span id="%s" class="doc-bookmark">%s' % (
+                    start_tag, tok.meta["bookmark"], content.replace("</h", "</span></h", 1))
             if level == 1:
                 title = plain_text(tokens[start + 1])
                 head.children += [heading_html, SLOT_META]
@@ -1046,7 +1079,7 @@ def render_body(tree, doc_path, page):
     body = "".join(n if isinstance(n, str) else n.html() for n in root)
 
     # same-document fragments resolve against this document's own ids
-    ids = {h[1] for h in headings}
+    ids = aliases | {h[1] for h in headings}
     for k, (href, new, kind) in enumerate(links):
         if kind == "same-document" and unquote(href[1:]) not in ids:
             links[k] = (href, new, "UNRESOLVED-ANCHOR (no heading %s in this document)" % href)
@@ -1415,7 +1448,10 @@ def render_document(tree, entry, report):
             siblings.append("      <li data-surface-nav-current></li>\n")
         else:
             siblings.append('      <li><a href="%s">%s</a></li>\n' % (esc(tree.rel(page, tree.page_path(d["path"]))), esc(d["label"])))
-    doc = head_block(tree, page, "method-ASK // " + entry["label"], title, LOCAL_CSS + CHROME_CSS,
+    styles = LOCAL_CSS + CHROME_CSS
+    if 'class="doc-bookmark"' in body:
+        styles += "  .doc-bookmark { scroll-margin-top: inherit; }\n"
+    doc = head_block(tree, page, "method-ASK // " + entry["label"], title, styles,
                      [("source-path", path), ("source-sha256", sha256(raw))])
     doc += shell_open(tree, page, crumb(tree, page, entry["label"]))
     doc += '<article class="doc-flow">\n' + body + "</article>\n"

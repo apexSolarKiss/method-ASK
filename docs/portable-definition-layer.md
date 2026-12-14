@@ -19,7 +19,7 @@ It is not a renderer, a substrate, or an execution. It is the durable object tho
 
 It clears the §Evidence thresholds as a **two-instance bracket across structurally different kinds of system**:
 
-- **[`asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK) (generative, implemented)** — the proven worked instance (milestone-14 portability frontier: recovery / auditability / consumability).
+- **[pipeline](https://github.com/apexSolarKiss/pipeline) (generative, implemented)** — the proven worked instance (milestone-14 portability frontier: recovery / auditability / consumability).
 - **[`urban-observatory`](https://github.com/apexSolarKiss/urban-observatory) (interpretive, non-generative — conceptual)** — independent-domain confirmation on the durability axis; the five facets map while it explicitly does *not* carry generative mechanics.
 
 The second instance is what disambiguates: a non-generative domain confirming the same durable-structure pattern is direct evidence the primitive concerns **durable normative structure across substrates, separable from generation** — not a feature of any one generator or domain.
@@ -61,13 +61,13 @@ These are what must survive a tool swap intact. The renderer, the base model, th
 
 These are **ASK-system worked examples and antecedent studies, not dependencies** — cite them as worked examples, never as imports.
 
-- **[`asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK)** — *generative, implemented.* One complete governed creative decision (brief → accepted asset) proven **recoverable** outside its tool (re-expressed as tool-agnostic structured data, reconstructed by a fresh reader), **auditable** without carrying the pixels (content hash for identity + durable pointer for access, inspection on demand), and worth holding even absent a downstream consumer (a receipt is valuable because it can be held, checked, and trusted). The durable object was the definition layer, not the generator, the base, or the pipeline. (Milestone-14 portability frontier + the byte-boundary and consuming-artifact findings.)
+- **[pipeline](https://github.com/apexSolarKiss/pipeline)** — *generative, implemented.* One complete governed creative decision (brief → accepted asset) proven **recoverable** outside its tool (re-expressed as tool-agnostic structured data, reconstructed by a fresh reader), **auditable** without carrying the pixels (content hash for identity + durable pointer for access, inspection on demand), and worth holding even absent a downstream consumer (a receipt is valuable because it can be held, checked, and trusted). The durable object was the definition layer, not the generator, the base, or the pipeline. (Milestone-14 portability frontier + the byte-boundary and consuming-artifact findings.)
 - **[`urban-observatory`](https://github.com/apexSolarKiss/urban-observatory)** — *interpretive, non-generative, conceptual.* Reconstructs public-record evidence (`Assumption → ImplementationSignal → ImplementationFinding → InterventionCandidate`), provenance-first, with **gated interpretation** as its bounded-discretion analog and a **reviewer-role boundary** as governance. All five facets map; **auditability by construction** — public-data-only + provenance-first makes the interpretation natively inspectable against the public record. UO confirms the durability axis **only**, and has **not built or adopted** a liftable portability layer.
 
 ## Evidence posture (read this before citing the primitive)
 
 ```text
-asset-pipeline-ASK  — proven generative worked instance (implemented)
+pipeline            — proven generative worked instance (implemented)
 urban-observatory   — confirmed interpretive instance (conceptual; durability axis only)
                       UO has NOT built or adopted liftable portability infrastructure
 ```

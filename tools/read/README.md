@@ -72,6 +72,7 @@ The build renders every page in memory first. It publishes nothing when any of t
 - A relative link, anchor or image does not resolve in the source tree, or a link is root-absolute. A path resolves only if every segment matches its directory entry exactly, case included: a clone on a case-insensitive volume would otherwise accept a link the deployment serves as 404.
 - An image names a remote file.
 - Raw HTML is anything but the allowlisted image markup: lowercase `<img>` tags whose only attributes are a double-quoted `src` naming a hosted `.png` file under `docs/` and a double-quoted `alt`, each at most once, separated only by spaces, tabs or newlines.
+  - Before this check, the reader consumes two exact standalone bookmarks paired with their renamed headings. These preserve `#asset-pipeline-ask` in `examples/asset-pipeline-ASK.md` and `#worked-example-asset-pipeline-ask` in `docs/method.md`. The reader emits its own IDs from a fixed map.
   - Every other element, end tag and attribute fails, `style` and `on*` event handlers included.
   - So do comments, CDATA sections, declarations, processing instructions, a `src` with a URL scheme, and raw text containing `<!`, `<?` or `</script` in any case.
   - HTML written inside a code span or a fenced block is literal text, not raw HTML.
