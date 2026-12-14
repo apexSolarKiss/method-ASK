@@ -12,7 +12,7 @@ This repo carries the cross-project method for designing systems that build syst
 
 - **`method-ASK`** (this repo) — methodology layer, upstream
 - **[`control-surface`](https://github.com/apexSolarKiss/control-surface)** — execution-protocol layer
-- **project repos** — downstream applications ([`asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK), [`urban-observatory`](https://github.com/apexSolarKiss/urban-observatory), [`mazes-ASK`](https://github.com/apexSolarKiss/mazes-ASK))
+- **project repos** — downstream applications ([**pipeline**](https://github.com/apexSolarKiss/pipeline), [`urban-observatory`](https://github.com/apexSolarKiss/urban-observatory), [`mazes-ASK`](https://github.com/apexSolarKiss/mazes-ASK))
 
 The methodology layer articulates the cross-project method; the execution-protocol layer encodes calibrated rules that operationalize the method per session; project repos apply the method and execution-protocol lineage to concrete domains.
 

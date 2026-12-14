@@ -39,7 +39,7 @@
   "examples": [
     {"path": "examples/system-ASK.md", "label": "system-ASK"},
     {"path": "examples/system-ASK-bounded-generativity.md", "label": "system-ASK bounded generativity"},
-    {"path": "examples/asset-pipeline-ASK.md", "label": "asset-pipeline-ASK"},
+    {"path": "examples/asset-pipeline-ASK.md", "label": "pipeline"},
     {"path": "examples/design-system-ASK.md", "label": "design-system-ASK"},
     {"path": "examples/image-making-source-of-intent.md", "label": "image-making source of intent"},
     {"path": "examples/urban-observatory.md", "label": "urban-observatory"}

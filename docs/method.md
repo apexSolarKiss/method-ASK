@@ -27,7 +27,7 @@ The nudge layer adds something different from a metaphor. It is an operational s
 
 ## What This Doc Captures
 
-The method is the practice of designing systems whose structure is itself worth articulating before, during, and after implementation. The mature worked example this document currently centers is [`apexSolarKiss/asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK) — an information architecture for commercial visual asset production pipelines. The project is the worked example; the method is the durable element.
+The method is the practice of designing systems whose structure is itself worth articulating before, during, and after implementation. The mature worked example this document currently centers is [`apexSolarKiss/pipeline`](https://github.com/apexSolarKiss/pipeline) — an information architecture for commercial visual asset production pipelines. The project is the worked example; the method is the durable element.
 
 The method is not a single principle. It is a coherent collection of pre-architecture moves, execution disciplines, synthesis disciplines, cross-phase workflow shape, surface-and-voice discipline, and a recursive observation about methodology itself.
 
@@ -39,7 +39,7 @@ The method applies across recursive system roles, not a single fixed level.
 
 - **Articulated system** — a discrete artifact or project whose structure is worth making explicit. [`apexSolarKiss/mazes-ASK`](https://github.com/apexSolarKiss/mazes-ASK) (formerly `mazeASK`) is the historical project-scale example: a concrete maze-game repo whose Model-A workflow pressure helped surface the need for a reusable control-surface pattern, later generalized in [`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface). That Model-A period is the historical example; the project itself continues under the current model.
 - **System-of-systems** — an operational system composed of interacting subsystems. A governed visual asset production pipeline can fit this role: brand inputs, product data, reference systems, generation surfaces, curation seams, governance records, and output assets operate together as one production system.
-- **System-building system** — a system that produces, governs, templates, or instantiates other systems. [`apexSolarKiss/asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK) fits this role for governed visual asset production pipelines. [`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface) fits this role for AI-native execution workflows.
+- **System-building system** — a system that produces, governs, templates, or instantiates other systems. [`apexSolarKiss/pipeline`](https://github.com/apexSolarKiss/pipeline) fits this role for governed visual asset production pipelines. [`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface) fits this role for AI-native execution workflows.
 
 The method does not change shape across these roles. Ontology development, vocabulary deconstruction, architecture-attempt-before-prototype, pressure-surface prototypes, ceremony budget, evidence-trail integrity, self-superseding clauses, the swing, the rake, and the fresh-context critique cycle apply whether the work is an articulated system, a system-of-systems, or a system-building system.
 
@@ -55,13 +55,13 @@ Articulating what concepts exist and how they connect — the structured-definit
 
 This is distinct from data modeling or schema design. Data modeling answers "what fields does this record have?" Schema design answers "what tables exist and how are they related?" Ontology development answers a deeper question: "what categories of thing does this work treat as load-bearing? what relationships among them make the structure cohere? what would be lost if any single category collapsed?"
 
-In the asset-pipeline-ASK worked example, the ontology work is the IA layered-content articulation: what kinds of information operate at brand-system, category / product-class, packet, slot, and other layers; how those layers inherit, override, and combine; what is shared upstream and what is specific downstream.
+In the **pipeline** worked example, the ontology work is the IA layered-content articulation: what kinds of information operate at brand-system, category / product-class, packet, slot, and other layers; how those layers inherit, override, and combine; what is shared upstream and what is specific downstream.
 
 ### Vocabulary / language deconstruction
 
 Pressure-test the words you are using before committing them to schema or to architectural claims. Make sure terminology is doing the work you think it is. Surface where two words are being used as synonyms when they should not be. Surface where a single word is hiding distinctions that matter.
 
-In asset-pipeline-ASK, the architecture-vocabulary-pass-v1 was this discipline in operation: five carrier-and-discretion distinctions (runtime curation vs upstream setup; prose vs structural representation; visual inputs vs prose fallback; scoped mode-independence; approximate layer count vs load-bearing inheritance) were surfaced before they could harden into structure, while there was still room to refine them.
+In **pipeline**, the architecture-vocabulary-pass-v1 was this discipline in operation: five carrier-and-discretion distinctions (runtime curation vs upstream setup; prose vs structural representation; visual inputs vs prose fallback; scoped mode-independence; approximate layer count vs load-bearing inheritance) were surfaced before they could harden into structure, while there was still room to refine them.
 
 #### Persistence claims
 
@@ -355,15 +355,15 @@ Both preserve productive opposition, but they do so through different structures
 
 ## Methodology as First-Class Subject
 
-The recursive observation: the method itself is part of the project's articulated value. The asset-pipeline-ASK grounding note frames the project as more than a pipeline — *"a prototype system for designing such systems."* The meta-pattern (the moves articulated above) is what makes the project's approach reusable beyond its single domain.
+The recursive observation: the method itself is part of the project's articulated value. The **pipeline** grounding note frames the project as more than a pipeline — *"a prototype system for designing such systems."* The meta-pattern (the moves articulated above) is what makes the project's approach reusable beyond its single domain.
 
 This document is the first move toward making the method legible as itself. Before this document, the method lived diffused across `AGENTS.md` rules, milestone notes, the corrective-principles section of milestone-7, and the article line. A returning operator or external reader could reconstruct the architecture-of-furniture-image-production from the docs much more readily than the architecture-of-arriving-at-such-architectures. If the meta-pattern is load-bearing for how the project is understood beyond its single domain, it should be legible as itself, not only as residue.
 
-The recursive shape: this document applies the method to itself. It is an architecture-attempt-before-prototype for the methodology layer. It is a synthesis-attempt-against-concrete-example (the concrete example being asset-pipeline-ASK). It carries a self-superseding clause. The method's own articulation respects the method's own discipline.
+The recursive shape: this document applies the method to itself. It is an architecture-attempt-before-prototype for the methodology layer. It is a synthesis-attempt-against-concrete-example (the concrete example being **pipeline**). It carries a self-superseding clause. The method's own articulation respects the method's own discipline.
 
 ## Worked Example: asset-pipeline-ASK
 
-The method is visible in the project's history.
+The history of **pipeline** shows the method in practice.
 
 The first swing was pure ontology — abstract architecture work. Then a directional reversal toward implementation produced the v1 prototype: the SKU-driven Furniture v1 base operationalized end-to-end, three other modes probed at probe-depth, the architecture surviving cross-mode pressure without structural mutation.
 
@@ -410,5 +410,5 @@ The articulation is not finished. Each method element above could earn its own d
 - [`docs/seed-mediated-generated-interface.md`](seed-mediated-generated-interface.md) — the **seed-mediated generated interface** pattern (a seed — repo / packet / prompt — + delivery wrapper supplies the material and behavior for an AI runtime to render the interface in conversation); **carrier** (repo- / packet- / prompt-mediated) and **runtime context** (self-contained opaque / connected authorized / author-controlled null) are orthogonal axes; setup UX is method-bearing; **operator distance** sets the encoding budget; observed across packet + prompt carriers (the repo-mediated *delivered* form is the forward AP/UO launch shape, not yet instantiated); the external-review packet subtype stays a held candidate. Repo-mediated GI is one carrier species of this genus
 - [`apexSolarKiss/control-surface`](https://github.com/apexSolarKiss/control-surface) — the execution-protocol repo that operationalizes the method; carries `AGENTS.md` rules, templates, prompts, and project-instantiation workflow
 - [`apexSolarKiss/control-surface/docs/architecture.md`](https://github.com/apexSolarKiss/control-surface/blob/main/docs/architecture.md) — the execution-protocol repo's role-model architecture
-- [`apexSolarKiss/asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK) — the mature worked example the method has been pressure-tested against
+- [`apexSolarKiss/pipeline`](https://github.com/apexSolarKiss/pipeline) — the mature worked example the method has been pressure-tested against
 - [`apexSolarKiss/mazes-ASK`](https://github.com/apexSolarKiss/mazes-ASK) (formerly `mazeASK`) — separate project; its Model-A period is the historical origin case for the retired split-execution generation; the project itself continues under the current model

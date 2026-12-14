@@ -81,7 +81,7 @@ A fourth is argued in full in the essay line and carried here by reference: **in
 
 ## Artifact governance
 
-**Artifact governance** is governance applied to a single produced artifact rather than a system: it binds an accepted artifact to its **claim register, permitted use, circulation, approval, and answerability.** It is the domain implementation of governance architecture inside a production pipeline — image-making and asset production are the worked instances ([`examples/image-making-source-of-intent.md`](../examples/image-making-source-of-intent.md); [`asset-pipeline-ASK`](https://github.com/apexSolarKiss/asset-pipeline-ASK)).
+**Artifact governance** is governance applied to a single produced artifact rather than a system: it binds an accepted artifact to its **claim register, permitted use, circulation, approval, and answerability.** It is the domain implementation of governance architecture inside a production pipeline — image-making and asset production are the worked instances ([`examples/image-making-source-of-intent.md`](../examples/image-making-source-of-intent.md); [**pipeline**](https://github.com/apexSolarKiss/pipeline)).
 
 Artifact governance does **not** author the work. **Authorship is attributable through source of intent, bounded discretion, judgment-bearing intervention, selection, and closure.** Artifact governance constrains and records the accepted work's claim, use, and answerability; it preserves attribution and recourse, but it does not itself create authorship.
 
