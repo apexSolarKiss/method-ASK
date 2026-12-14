@@ -5,11 +5,11 @@
  * and regenerate; edits here are lost.
  *
  * operator canonical            system-ASK-topology.source.js
- * operator canonical version    source-v14
+ * operator canonical version    source-v15
  * operator canonical render     render-v28
- * operator canonical date       2026-11-25
- * operator canonical SHA-256    4a5045ed8cae56f949bbbd8b6101d3d3d5e557d4956fe52ed292d4c5afcaa2ca
- * input manifest SHA-256        e6241448cef7777414a2b49a5cdb7966e89325808b1828ceffe859a0fc934c6e
+ * operator canonical date       2026-12-13
+ * operator canonical SHA-256    d92b10ea167a50f0f921c2c193a100a885ee597a4b28394e4964a85a9848a98e
+ * input manifest SHA-256        2c5215a75562707c982f00d503a222099b8817b8f9210ff28fbba71a23b02746
  *
  * This is a PROJECTION: 8 of 12 top-level branches are carried, and the
  * remaining 4 are not present. The operator canonical is not publicly resolvable and
@@ -125,7 +125,7 @@ window.TREE_D03_PUBLIC = {
             },
             {
               "label": "worked examples",
-              "note": "asset-pipeline-ASK · urban-observatory · design-system-ASK · image-making-source-of-intent"
+              "note": "pipeline · urban-observatory · design-system-ASK · image-making-source-of-intent"
             },
             {
               "label": "method grounding note",
@@ -290,10 +290,10 @@ window.TREE_D03_PUBLIC = {
     {
       "kind": "section",
       "label": "downstream project repos",
-      "tag": "separately operated (asset-pipeline-ASK · urban-observatory) · own substantive absorption decisions · standing GREEN protocol / DS maintenance grants",
+      "tag": "separately operated (pipeline · urban-observatory) · own substantive absorption decisions · standing GREEN protocol / DS maintenance grants",
       "children": [
         {
-          "label": "asset-pipeline-ASK",
+          "label": "pipeline",
           "children": [
             {
               "label": "primary pressure surface"
