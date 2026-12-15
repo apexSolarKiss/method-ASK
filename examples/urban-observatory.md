@@ -2,7 +2,7 @@
 
 ## Role in the method
 
-[`apexSolarKiss/urban-observatory`](https://github.com/apexSolarKiss/urban-observatory) is the newer pressure surface that exposed method-layer material [**pipeline**](https://github.com/apexSolarKiss/pipeline) had not pressured. The project is in early bootstrap / prototype-planning phase, and its pressure has been concentrated at inception and instantiation: source-of-intent recovery, validation loops, bootstrap grounding-note lifecycle, and the external-handoff classification observation.
+The early work on [`apexSolarKiss/urban-observatory`](https://github.com/apexSolarKiss/urban-observatory) raised questions that [**pipeline**](https://github.com/apexSolarKiss/pipeline) had left open. How does a project recover and validate intent before a repo exists? What belongs in the grounding note once the repo takes shape? Which claims in a handoff can guide current work?
 
 The role is structural, not biographical. The project is the worked example; the method is the durable element.
 
@@ -15,7 +15,7 @@ The following method elements emerged through urban-observatory work:
 - **Bootstrap / post-bootstrap grounding-note freshness** — pre-repo grounding notes carry repo-shape thinking, planned file inventory, "future repo" framing. Once the repo exists and owns project truth, that material becomes fast-aging.
 - **Architecture-uncertain instantiation pressure** — validated that the architecture-uncertain overlay generalizes beyond [**pipeline**](https://github.com/apexSolarKiss/pipeline) to a second pressure surface.
 - **Cross-surface critique as method instrument** — the protocol repo was reviewed not only against its own grounding note but in the context of its downstream repos and their grounding notes. That broader synthesis caught a failure mode that downstream-local critique could not.
-- **External-handoff classification (observation-level)** — `urban-observatory`'s grounding note v12 added a project-specific domain-authority handoff classification guardrail. ASK is the project's architect/operator; its domain authority / strategic vision is Teresa (TMK). The method-relevant issue is how domain-authority input is classified before it reshapes current repo work. The five-category classification (valid source-of-intent / current-stage refinement / future roadmap / advisor scratch / premature implementation architecture) is project-specific; the generalized observation that external source-of-intent loops may benefit from stage-aware classification is preserved at observation-level pending further evidence (typically a second project showing the same pressure, or a strong structural argument).
+- **Domain-authority handoffs** // ASK is the project's architect/operator. Teresa (TMK) holds domain authority and sets the strategic vision. The project's grounding note v12 added a guardrail for incoming handoffs. Before a claim guides current repo work, classify it against the current project stage as valid source-of-intent, current-stage refinement, future roadmap, advisor scratch or premature implementation architecture.
 
 ## What the protocol repo absorbed
 
@@ -26,11 +26,11 @@ The following method elements emerged through urban-observatory work:
 - Architecture-uncertain rules overlay generalizability validated (the overlay was already in `control-surface`; urban-observatory pressure confirmed it earns its place beyond [**pipeline**](https://github.com/apexSolarKiss/pipeline))
 - [`control-surface/examples/urban-observatory/notes.md`](https://github.com/apexSolarKiss/control-surface/blob/main/examples/urban-observatory/notes.md) workflow-asset summary
 
-Per the absorption discipline, `control-surface` explicitly declined to absorb the external-handoff classification rule. The project-specific guardrail stays in `urban-observatory`'s grounding note; the generalized observation routes here.
+`control-surface` declined to absorb the project's handoff guardrail. It stayed in the `urban-observatory` grounding note. `method-ASK` initially recorded the broader pattern as an observation.
 
 ## What method-ASK preserves
 
-[`docs/method.md`](../docs/method.md) references urban-observatory contextually in source-of-intent and adversarial-iteration sections. [`docs/source-of-intent.md`](../docs/source-of-intent.md) carries the recovered-intent / validation-loop pattern as method doctrine and the external-handoff classification as an observation-level subsection — explicitly labeled, with the candidate generalization stated but not promoted to rule.
+[`docs/method.md`](../docs/method.md) links to *From Conversation to Control Surface*, an account of how the project began. [`docs/source-of-intent.md`](../docs/source-of-intent.md) describes how to recover and validate intent. Its [handoff rule](../docs/source-of-intent.md#external--domain-authority-handoff-classification) applies wherever domain authority and the architect/operator role are separate. Classify each claim independently. A domain judgment can bind within its delegated scope while an implementation proposal in the same memo remains premature. The proposal stays on hold until the architect/operator promotes it. Review alone does not advance the project stage.
 
 ## Boundary notes
 
@@ -41,4 +41,4 @@ Domain-specific content lives in [`apexSolarKiss/urban-observatory`](https://git
 - the project-specific domain-authority handoff classification guardrail itself (lives in `urban-observatory`'s grounding note v12)
 - protected payloads (project-specific source-of-intent loops, project positioning, planning-domain vocabulary)
 
-[Method-ASK](../README.md) carries only what generalizes beyond the urban-observatory domain. The domain-authority handoff instance is preserved here at observation-level only; if a second project surfaces the same external-source-of-intent-loop pressure, the pattern may earn rule-level treatment in a future `docs/external-handoff-classification.md`.
+[Method-ASK](../README.md) promoted the rule under the [structural-argument exception](../docs/absorption-discipline.md#evidence-thresholds). The split in authority creates the same need to classify claims across projects. The only open question is whether the rule will outgrow the categories in `docs/source-of-intent.md` and need its own document, `docs/external-handoff-classification.md`.
