@@ -2,7 +2,9 @@
    Source data for the method-ASK topology / relative-externality map diagram.
    Renderable by diagrams-static-H-engine.js.
 
-   D02 // method-ASK topology / relative-externality map // source-v11 // 2026-12-13
+   D02 // method-ASK topology / relative-externality map // source-v12 // 2026-12-15
+   v12 (2026-12-15) records the scope of the personal-context-system root AGENTS.md.
+   Render stays at render-v23.
    v11 (2026-12-13) updates the project node to pipeline. The worked example
    keeps its filename. Render stays at render-v23.
    v10 (2026-11-25): mazes-ASK currency. The repository formerly named mazeASK was renamed
@@ -181,7 +183,7 @@ window.TREE_D02 = {
       children: [
         { label: 'pipeline', note: 'mature primary pressure surface · separately operated under a standing GREEN maintenance grant' },
         { label: 'urban-observatory', note: 'newer · source-of-intent recovery pressure · separately operated under a standing GREEN maintenance grant' },
-        { label: 'personal-context-system', note: 'public scaffold · the SMGI proof surface (seed-mediated setup prompt >> working system) · direct-core consumer, but applicable-but-carrier-blocked for the shared protocol (no root AGENTS.md) — the proof role and the carrier hold are distinct' },
+        { label: 'personal-context-system', note: 'public scaffold · the SMGI proof surface (seed-mediated setup prompt >> working system) · direct-core consumer · root AGENTS.md governs scaffold maintenance only · generated personal systems remain outside its scope' },
         { label: 'mazes-ASK', note: 'formerly mazeASK · continuing project · operated directly from ecology', children: [
           { label: 'Model A origin case, as mazeASK', note: 'historical · retired split-execution generation', status: 'legacy' },
         ]},
