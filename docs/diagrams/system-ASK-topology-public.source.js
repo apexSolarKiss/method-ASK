@@ -5,11 +5,11 @@
  * and regenerate; edits here are lost.
  *
  * operator canonical            system-ASK-topology.source.js
- * operator canonical version    source-v15
+ * operator canonical version    source-v16
  * operator canonical render     render-v28
- * operator canonical date       2026-12-13
- * operator canonical SHA-256    d92b10ea167a50f0f921c2c193a100a885ee597a4b28394e4964a85a9848a98e
- * input manifest SHA-256        2c5215a75562707c982f00d503a222099b8817b8f9210ff28fbba71a23b02746
+ * operator canonical date       2026-12-15
+ * operator canonical SHA-256    21198787db8b4f0ca31634cd6f3fa8106484b682438d897250cf9a14e91fd41e
+ * input manifest SHA-256        39215117cfc0f12e9e66c8ae8082dcb7b1a1ab2516ed15f0deb4299101ceb150
  *
  * This is a PROJECTION: 8 of 12 top-level branches are carried, and the
  * remaining 4 are not present. The operator canonical is not publicly resolvable and
@@ -89,6 +89,10 @@ window.TREE_D03_PUBLIC = {
                 {
                   "label": "source-of-intent",
                   "note": "operational / handling face"
+                },
+                {
+                  "label": "intent-artifacts",
+                  "note": "what carries intent, how it takes effect and how it ages"
                 },
                 {
                   "label": "governance",
@@ -254,11 +258,11 @@ window.TREE_D03_PUBLIC = {
             {
               "kind": "group",
               "label": "surface patterns",
-              "note": "page-shell contracts for LIVE surfaces · do NOT seal · a named group, not a third class",
+              "note": "frame or run on live pages · separate from the two artifact classes",
               "children": [
                 {
                   "label": "surface-shell",
-                  "note": "the one instance · shared chrome for a family of surfaces · re-synced while running, never frozen"
+                  "note": "one example · shared page chrome · live consumers refresh their copies when the contract changes"
                 }
               ]
             },
@@ -367,8 +371,8 @@ window.TREE_D03_PUBLIC = {
               "note": "prompt-mediated setup prompt → working system · repo fallback"
             },
             {
-              "label": "trust-boundary proof",
-              "note": "grant boundary = content boundary · structural wall"
+              "label": "trust boundary",
+              "note": "folders mark the boundary · the wall is structural only where the operating surface is confined to the granted subtree"
             },
             {
               "label": "contains no private personal context",
@@ -389,11 +393,11 @@ window.TREE_D03_PUBLIC = {
       "children": [
         {
           "label": "advisor surface",
-          "note": "GPT / Claude chat · outside execution thread · no repo-write authority"
+          "note": "ASK assigns the reviewer · outside the execution thread · no repo-write authority"
         },
         {
           "label": "active control surface",
-          "note": "Claude Code · executor"
+          "note": "ASK assigns the executor for the session · one writer per branch"
         },
         {
           "label": "parent coordinator serializes",
