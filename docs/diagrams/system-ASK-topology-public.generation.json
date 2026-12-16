@@ -6,22 +6,22 @@
  },
  "inputManifest": {
   "file": "projection-input.json",
-  "sha256": "2c5215a75562707c982f00d503a222099b8817b8f9210ff28fbba71a23b02746",
+  "sha256": "39215117cfc0f12e9e66c8ae8082dcb7b1a1ab2516ed15f0deb4299101ceb150",
   "bytes": 2747
  },
  "canonicalInput": {
   "file": "system-ASK-topology.source.js",
-  "sha256": "d92b10ea167a50f0f921c2c193a100a885ee597a4b28394e4964a85a9848a98e",
-  "bytes": 22657,
+  "sha256": "21198787db8b4f0ca31634cd6f3fa8106484b682438d897250cf9a14e91fd41e",
+  "bytes": 22676,
   "parsedTuple": {
-   "sourceVersion": "source-v15",
+   "sourceVersion": "source-v16",
    "renderVersion": "render-v28",
-   "date": "2026-12-13"
+   "date": "2026-12-15"
   }
  },
  "htmlShell": {
   "file": "system-ASK-topology.html",
-  "sha256": "8372e78fc27a40348b31e83b29064db6b22b32d756711d74dbaf97c61cff7104",
+  "sha256": "89cd23ad797374d6eccfcfefc14b49637f677530e85d8d22eae5fcfa5f4a66df",
   "bytes": 5587
  },
  "determinism": "the three generated artifacts are a pure function of exporter + input-manifest + canonical + html-shell bytes",
@@ -60,12 +60,12 @@
  "outputs": {
   "source": {
    "file": "system-ASK-topology-public.source.js",
-   "sha256": "e6637d1153a2f9d337a42dbda74b83dfcedf4d957bd922fbad9597cca3597a70",
-   "bytes": 16522
+   "sha256": "248931a777bd65a2432a5bb54d3d0c563be9331c79b1a2f1dd2188fbb02ccf01",
+   "bytes": 16783
   },
   "html": {
    "file": "system-ASK-topology-public.html",
-   "sha256": "ec483a69e4415cf561dbf2e399b67c99dc71a4383c90b93dae253cd7b8e0032c",
+   "sha256": "e346e65036e69a874efe6b1dd43512e1709946af5121c5c6281252fc010c9808",
    "bytes": 5481
   },
   "receipt": {

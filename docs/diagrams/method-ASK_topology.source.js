@@ -2,7 +2,10 @@
    Source data for the method-ASK topology / relative-externality map diagram.
    Renderable by diagrams-static-H-engine.js.
 
-   D02 // method-ASK topology / relative-externality map // source-v12 // 2026-12-15
+   D02 // method-ASK topology / relative-externality map // source-v13 // 2026-12-15
+   v13 (2026-12-15) adds intent artifacts, identifies roles by assignment and
+   distinguishes ordinary inheritance, edit support and technical confinement.
+   Render stays at render-v23.
    v12 (2026-12-15) records the scope of the personal-context-system root AGENTS.md.
    Render stays at render-v23.
    v11 (2026-12-13) updates the project node to pipeline. The worked example
@@ -89,6 +92,7 @@ window.TREE_D02 = {
         { kind: 'group', label: 'doctrine docs', note: 'source-of-intent doctrine cluster + method spine', children: [
           { label: 'normative-apex.md', note: 'structural source-of-intent · the apex role' },
           { label: 'source-of-intent.md', note: 'operational / handling face' },
+          { label: 'intent-artifacts.md', note: 'carrier classes · activation · relay vs feeding · provenance projection' },
           { label: 'governance.md', note: 'governance architecture · rulemaking → verification → recourse' },
           { label: 'bounded-generativity.md', note: 'bounded discretion + functional judgment topology' },
           { label: 'seed-mediated-generated-interface.md', note: 'SMGI doctrine — seed >> loading boundary >> grammar >> runtime; the two committed SMGI figures illustrate it' },
@@ -131,13 +135,15 @@ window.TREE_D02 = {
       tag: 'operator-side · inherited by reference · not absorbed',
       children: [
         { label: 'ASK as source-of-intent principal', note: 'upstream normative authority' },
-        { label: 'personal-ASK/inheritable/', note: 'external WALL-SAFE grant surface · the external read/folder grant reaches this subtree and NOTHING else · inherited by reference', children: [
+        { label: 'personal-ASK/inheritable/', note: 'ordinary inheritance follows the declared grant · inherit named authorities by reference · access alone creates no conformance duty', children: [
           { label: 'context architecture ADR', note: 'cross-tool inheritance boundary' },
           { label: 'brand architecture', note: 'tier model authority' },
           { label: 'visual identity system', note: 'visual decisions authority' },
           { label: 'voice / style / typography' },
         ]},
-        { label: 'household personal-context perimeter outside the external grant', note: 'two subject-owned instances · instance boundaries organize ownership / retrieval / maintenance / least-need access, NOT default confidentiality · WALL-BOUND content + confidential enclaves remain outside that grant · operator capability ≠ audience authority' },
+        { label: 'support for an authorized edit', note: 'the assigned executor may use only the supporting material authorized for that edit · the permission ends with the task' },
+        { label: 'private context stays outside ordinary inheritance', note: 'permission to edit gives no general access or permission to share' },
+        { label: 'technical confinement', note: 'folder separation makes the boundary auditable · the wall is structural only where the named surface is verifiably confined to the granted subtree' },
       ],
     },
     {
@@ -145,8 +151,8 @@ window.TREE_D02 = {
       tag: 'how surfaces compose',
       children: [
         { label: 'ASK as relay / mediation operator', note: 'conduit · adopts advisor output into operative direction' },
-        { label: 'advisor surface', note: 'GPT / Claude chat outside execution thread · no repo-write authority' },
-        { label: 'execution surface', note: 'Claude Code · repo-attached executor · single-writer-per-branch' },
+        { label: 'advisor surface', note: 'ASK assigns the reviewer · outside the execution thread · no repo-write authority' },
+        { label: 'execution surface', note: 'ASK assigns the repo-attached executor for the session · one writer per branch' },
         { label: 'operative relay = adoption event', note: 'not all forwarding · fix-direction / question-forwarding / classification ≠ adoption' },
       ],
     },
