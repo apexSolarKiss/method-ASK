@@ -77,12 +77,12 @@ This doc lands the **method primitive, not an implementation protocol.** It name
 ## Tiering (where the primitive and its relations live)
 
 - **[`method-ASK`](../README.md)** owns the primitive definition — this doc.
-- **Project repos** reference the primitive at high-level doctrine altitude — **not** as schema, proof-test, or implementation requirement. AP is the antecedent worked instance; UO holds a scratch analog it has not adopted.
+- **Project repos** reference the primitive at high-level doctrine altitude — **not** as schema, proof-test, or implementation requirement. **pipeline** is the antecedent worked instance; UO holds a scratch analog it has not adopted.
 - A cross-repo *relationship* record, if/when warranted, belongs in [`control-surface`](https://github.com/apexSolarKiss/control-surface), not here.
 
 ## Boundaries
 
-- **Method-level, not project-specific.** AP is one implemented instance; UO is a conceptual second on the durability axis. Both cited as instances, **not dependencies or imports**.
+- **Method-level, not project-specific.** **pipeline** is one implemented instance; UO is a conceptual second on the durability axis. Both cited as instances, **not dependencies or imports**.
 - **This defines the primitive; it authorizes nothing operational.** No schema, no project migration, no client doctrine, no implementation, no downstream repo mutation. No UO adoption claim; no "built second instance" claim.
 - **Auditability and accountability ≠ verification discipline.** Auditability and accountability are properties the durable object must preserve. The execution-time instruments, checks, and review procedures that test whether those properties are satisfied are not themselves facets or instances of the Portable Definition Layer; they belong to the verification discipline. A verification system may enforce or evaluate a portable definition layer without becoming the durable object it tests.
 - **It does not import bounded generativity's mechanics.** The durability axis is separable from generation; an interpretive instance carries no candidate-generation, creative-selection, or variance management.
@@ -90,7 +90,7 @@ This doc lands the **method primitive, not an implementation protocol.** It name
 
 ## Anchors
 
-- Public articulation: [*The Missing Layer Is Not Generation*](https://atomicspacekitten.substack.com/p/the-missing-layer-is-not-generation) (asset-pipeline-ASK domain, 2026-06-13) — the outward translation; companion to [*Creative Discretion Is Not Creative Intent*](https://atomicspacekitten.substack.com/p/creative-discretion-is-not-creative). The article translates the finding outward; the repo/finding chain (AP milestone-14) is the source of truth.
+- Public articulation: [*The Missing Layer Is Not Generation*](https://atomicspacekitten.substack.com/p/the-missing-layer-is-not-generation) (**pipeline** domain, 2026-06-13) — the outward translation; companion to [*Creative Discretion Is Not Creative Intent*](https://atomicspacekitten.substack.com/p/creative-discretion-is-not-creative). The article translates the finding outward; the repo/finding chain (**pipeline** milestone-14) is the source of truth.
 - Sibling primitive: [`docs/bounded-generativity.md`](bounded-generativity.md) — the **process** axis this is positioned against.
 - Inbound routing record: `2026-06-13_asset-pipeline-ASK_to_method-ASK_portable-definition-layer-candidate-primitive.md` — retained in the ecology operator surface's intent inbox; resolve its current physical path through `ecology-ASK-EXTERNAL/_INDEX-ecology-ASK.md` (ingested 2026-06-13).
 - Interpretive second-instance confirmation: `2026-06-13_urban-observatory_to_method-ASK_portable-definition-layer-interpretive-instance-feedback.md` — retained in the ecology operator surface's intent inbox; resolve its current physical path through `ecology-ASK-EXTERNAL/_INDEX-ecology-ASK.md` (ingested 2026-06-13).

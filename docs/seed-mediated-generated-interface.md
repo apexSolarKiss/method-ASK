@@ -41,7 +41,7 @@ connected authorized    the runtime has authorized live access to the author's r
 author-controlled null  the author's own runtime  >> the NULL case (no opacity, no delivery failure surface)
 ```
 
-The two axes are orthogonal — the same carrier can run in any runtime context, and the same runtime context can carry any species. Worked polarity (below): on carrier, PCS and AP-external are opposite; on runtime context they are the *same* (self-contained opaque), while UO-4TMK is the outlier — the runtime with the **most** authorized context access, though it is *packet*-mediated by carrier. Do not let "repo access at runtime" bleed into "repo-mediated delivery."
+The two axes are orthogonal — the same carrier can run in any runtime context, and the same runtime context can carry any species. Worked polarity (below): on carrier, PCS and the external review in **pipeline** are opposite; on runtime context they are the *same* (self-contained opaque), while UO-4TMK is the outlier — the runtime with the **most** authorized context access, though it is *packet*-mediated by carrier. Do not let "repo access at runtime" bleed into "repo-mediated delivery."
 
 **The hard case is runtime opacity.** The author ships behavior and the loading path, but the generated thread is **not itself an authority surface**. A seed-mediated interface running in a runtime the author *does* control (the null case) has none of this failure surface — **opacity is the condition that gives the doctrine its bite, not the carrier name.**
 
@@ -119,20 +119,20 @@ An outside party can supply genuinely external judgment through an operator-assi
 
 ## Worked cases — classified by carrier and runtime context
 
-The genus is observed across two carrier species (packet, prompt); the **repo-mediated *delivered* species is not yet instantiated** — it is the forward form of AP + UO at launch, intended, not yet observed. So these are worked cases of the **genus**, not evidence of the repo-named species.
+The genus is observed across two carrier species (packet, prompt); the **repo-mediated *delivered* species is not yet instantiated** — it is the forward form of **pipeline** + UO at launch, intended, not yet observed. So these are worked cases of the **genus**, not evidence of the repo-named species.
 
 ```text
 Case                          Carrier                          Runtime context           Operator distance
 Personal Context System       prompt-mediated (repo fallback)  self-contained opaque     high (self-setup)
 Internal domain review (4TMK) packet-mediated                  connected authorized      low (operator-loaded)
-External review (AP)          packet-mediated                  self-contained opaque     intended high · observed low
+External review (pipeline)    packet-mediated                  self-contained opaque     intended high · observed low
 ```
 
 **Personal Context System (PCS) — prompt-mediated (repo fallback), self-contained opaque runtime, high operator distance.** The consumer loads a **setup prompt** into their own AI tool with no operator present; the repo is the *fallback* link, not the primary loading object — so this is prompt-mediated with a repo fallback, not a repo-mediated case. Setup is delivered as a **social-channel setup wrapper**: explain the purpose; tell the user to *paste* the prompt rather than understand it; give the raw setup URL; **name the fetch-failure mode** (the tool that cannot open links says so verbatim); provide a fallback repo link. PCS is the clearest evidence that the interface is *generated, not built*, and the strongest lightweight example of **social-channel setup UX**. Load-bearing lessons: first-action clarity and a fallback when the fetch fails.
 
 **Internal domain-expert review (governed elicitation; UO 4TMK) — packet-mediated, connected authorized runtime, low operator distance.** An operator loads the whole packet into a known, trusted-collaborator reviewer's standing advisor thread, which has **authorized live read access to the repo (+ scratch + EXTERNAL via the Dropbox connector)** — the runtime with the most authorized context access of the three, yet still packet-mediated by carrier. The package-loading burden on the consumer is low, so this case is **not** the source of heavy package-load UX; it is the source of three other durable lessons: the **packet carries the review behavior** (the standing advisor prompt infers none of it), and the **human artifact must survive its actual access path** — the reviewer can reach the artifact by clicking it inside the AI thread, which downloads the bare file and **leaves the package folder behind**. That access-path failure, not complex loading, is why the human artifact must render self-sufficiently.
 
-**External review (AP) — packet-mediated, self-contained opaque runtime; intended high operator distance, one completed run observed at low.** The design target is an outside reviewer who receives, processes, and loads the packet directly, with no operator between and no authorized repo access. That target is why the case carries the **strongest package-loading UX pressure**: the packet must be self-explaining, must **separate the human-facing artifact from the AI-facing facilitator materials** (the AI works from machine-readable source, not the heavy sealed artifact), and must carry an explicit return shape.
+**External review (pipeline) — packet-mediated, self-contained opaque runtime; intended high operator distance, one completed run observed at low.** The design target is an outside reviewer who receives, processes, and loads the packet directly, with no operator between and no authorized repo access. That target is why the case carries the **strongest package-loading UX pressure**: the packet must be self-explaining, must **separate the human-facing artifact from the AI-facing facilitator materials** (the AI works from machine-readable source, not the heavy sealed artifact), and must carry an explicit return shape.
 
 **The outside-reviewer run has now occurred.** It **confirms** an operator-assisted external-review instance while **modifying** the intended high-distance realization. One external producer completed a review of a shipped release and reached a defensible approve decision, judging implementation able to proceed. Two facts hold together and neither may be dropped: the judgment was **genuinely external** — the operator supplied activation, never the judgment — and the activation was **operator-assisted at low distance**, after an unassisted attempt failed. The decision ask was not self-evident on cold entry; it became legible only once a facilitator surfaced it. The run does not validate the unassisted onboarding path. The review did not independently surface the author-known open risks, and adversarial pressure on those risks was not demonstrated. One case.
 
@@ -143,9 +143,9 @@ So the **settled reusable / self-service external-review packet protocol remains
 **Evidence, stated honestly:**
 
 ```text
-packet-mediated               observed 2x   (AP external, UO 4TMK)
+packet-mediated               observed 2x   (pipeline external, UO 4TMK)
 prompt-mediated               observed 1x   (PCS setup, repo fallback)
-repo-mediated // delivered    observed 0x   (AP + UO launch form — intended, forward-looking, not yet instantiated)
+repo-mediated // delivered    observed 0x   (pipeline + UO launch form — intended, forward-looking, not yet instantiated)
 ```
 
 The earlier repo-mediated label named one carrier species, while the observed evidence establishes the broader seed-mediated genus.
@@ -190,6 +190,6 @@ This doc lands the **broad genus pattern**. The following are surface-local real
 - a **settled cross-carrier behavioral conformance test** — the principle (test whether the governance properties operate) is doctrine; the reusable checklist or score is held pending a second case;
 - **independently verified seed attestation**, and whether it can support a larger evidence stack — a self-carried marker does not independently establish conformance and is not added here;
 - a generalized **derivative-label taxonomy**, and whether repeated cases warrant a standalone seed-integrity doctrine rather than this section;
-- **delivered launch form** (e.g. "the user clones the repo and uses it") — a plausible **B2B** form for AP + UO, but **stated intent, not a landed instance**; it is **not** the universal launch form. Consumer-facing delivery, hosted-runtime, and monetization reasoning are **out of scope for this doctrine** and stay live on their originating surface, not method doctrine. **Runtime-native skill packaging is one possible substrate-specific delivery form inside this same held seam and may carry a host-specific activation path.** A `SKILL.md` bundle or host installation wrapper would still classify through the existing carrier axis and would not, by itself, establish SMGI membership. The current ASK evidence set includes no observed skill-packaged SMGI instance; this held possibility creates no method-level implementation requirement.
+- **delivered launch form** (e.g. "the user clones the repo and uses it") — a plausible **B2B** form for **pipeline** + UO, but **stated intent, not a landed instance**; it is **not** the universal launch form. Consumer-facing delivery, hosted-runtime, and monetization reasoning are **out of scope for this doctrine** and stay live on their originating surface, not method doctrine. **Runtime-native skill packaging is one possible substrate-specific delivery form inside this same held seam and may carry a host-specific activation path.** A `SKILL.md` bundle or host installation wrapper would still classify through the existing carrier axis and would not, by itself, establish SMGI membership. The current ASK evidence set includes no observed skill-packaged SMGI instance; this held possibility creates no method-level implementation requirement.
 
 The broad genus thesis is doctrine; the review-packet subtype, the stakes dial, and the delivered launch form stay held or out until their own gates land.

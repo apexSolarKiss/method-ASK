@@ -22,7 +22,7 @@ The following method elements emerged through **pipeline** work and were articul
 
 ## What the protocol repo absorbed
 
-[`control-surface`](https://github.com/apexSolarKiss/control-surface) absorbed the patterns that generalize beyond the asset-pipeline domain:
+[`control-surface`](https://github.com/apexSolarKiss/control-surface) absorbed the patterns that generalize beyond the project’s domain:
 
 - Aging-rate principle articulated in [`AGENTS.md`](https://github.com/apexSolarKiss/control-surface/blob/main/AGENTS.md), [`README.md`](https://github.com/apexSolarKiss/control-surface/blob/main/README.md#source-of-truth-split) source-of-truth split, and [`templates/grounding-note.template.md`](https://github.com/apexSolarKiss/control-surface/blob/main/templates/grounding-note.template.md)
 - Architecture-uncertain rules overlay at [`templates/overlays/architecture-uncertain-rules.template.md`](https://github.com/apexSolarKiss/control-surface/blob/main/templates/overlays/architecture-uncertain-rules.template.md) — opt-in for projects with architectural uncertainty
@@ -50,4 +50,4 @@ Domain-specific content lives in [`apexSolarKiss/pipeline`](https://github.com/a
 - the project's protected vocabulary, positioning, and strategic rationale
 - domain implementation detail beyond what is needed to make a method principle visible
 
-[Method-ASK](../README.md) carries only what generalizes beyond the asset-pipeline domain. When **pipeline** refines a principle further, the absorption flows through [`control-surface`](https://github.com/apexSolarKiss/control-surface) for execution-protocol patterns or directly upstream to method-ASK for methodology patterns.
+[Method-ASK](../README.md) carries only what generalizes beyond the project’s domain. When **pipeline** refines a principle further, the absorption flows through [`control-surface`](https://github.com/apexSolarKiss/control-surface) for execution-protocol patterns or directly upstream to method-ASK for methodology patterns.
