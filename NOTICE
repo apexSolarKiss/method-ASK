@@ -14,6 +14,15 @@ docs/diagrams/index.html.
 This product also includes the ASK social card, docs/og-image.png, copied
 unmodified from the ASK site (github.com/apexSolarKiss/ASK).
 
+pipeline (github.com/apexSolarKiss/pipeline)
+Copyright 2026 Andrew S Klug // ASK
+Licensed under the Apache License, Version 2.0.
+
+The method-ASK home page includes the original pipeline chamber illustration,
+docs/_chamber/intent-to-governed-asset.png, unchanged. The gallery sign
+exercise overlays method labels, adapts the chamber styles, interactive
+regions and controls, and adds the poster comparison and topic text.
+
 design-system-ASK
 Copyright 2026 Andrew S Klug // ASK
 

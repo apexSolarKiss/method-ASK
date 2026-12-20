@@ -1,0 +1,163 @@
+<!-- Source: method-ASK/docs/bounded-generativity.md
+     https://github.com/apexSolarKiss/method-ASK/blob/main/docs/bounded-generativity.md
+     Revisit this exercise if discretion, selection or permitted use changes.
+     The seven native disclosures own the copy. The interactive view moves their answers.
+     Original pipeline PNG unchanged. Method-ASK overlays its labels and adapts the interactive regions.
+     Copyright 2026 Andrew S Klug // ASK. Apache License 2.0. See NOTICE. -->
+<section id="chamber" tabindex="-1" aria-labelledby="ch-heading">
+  <header>
+    <h2 id="ch-heading">bounded generativity</h2>
+    <p>A rule can narrow the field. Who gets to choose?</p>
+  </header>
+  <figure aria-label="Explore the chamber">
+    <div id="ch-stage">
+      <img id="ch-art" width="2720" height="1530" alt="A magenta beam labeled Source of Intent passes through the Aperture of a glass cylinder. Realization produces a field of possible results, labeled Variance. A bracket marks the span of Discretion. A circular arrow marks Selection. The chosen cube passes out to the Governed Result." src="_chamber/intent-to-governed-asset.png" loading="lazy" fetchpriority="low" decoding="async">
+      {labels}
+                <svg id="ch-map" viewBox="0 0 2720 1530" aria-hidden="true" focusable="false" hidden>
+            <g data-region="discretion">
+        <rect class="label" x="1521" y="76" width="408" height="119" rx="36"/>
+        <path d="M1396 470 L1396 351 Q1397 273 1476 263 L1675 242 Q1690 241 1704 219 Q1724 192 1762 217 Q1781 235 1800 230 L1964 210 Q2053 208 2051 289 L2050 401 L1982 402 L1982 286 Q1984 257 1960 262 L1797 282 Q1768 284 1742 266 Q1729 288 1696 293 L1487 317 Q1464 318 1464 357 L1464 477 L1428 480 Z"/>
+      </g>
+      <g data-region="variance">
+        <rect class="label" x="1631" y="299" width="351" height="108" rx="32"/>
+        <path class="wire" d="M1576 572 L1806 408 L1978 601 M1806 408 L1730 577"/>
+        <path d="M1499 563 L1565 542 1611 560 1619 636 1546 662 1506 640 Z
+          M1650 551 L1728 538 1791 559 1791 651 1706 670 1650 649 Z
+          M1838 540 L1884 531 1925 542 1925 602 1876 611 1839 600 Z
+          M1913 637 L1963 596 2045 586 2076 679 2026 720 1941 731 Z
+          M1767 661 L1812 650 1851 664 1851 724 1803 734 1767 719 Z
+          M1554 702 L1638 691 1651 798 1577 815 Z
+          M1638 711 L1709 699 1756 717 1758 808 1679 821 1643 806 Z
+          M1580 833 L1619 826 1638 831 1639 891 1585 900 Z
+          M1622 888 L1710 874 1764 914 1754 1007 1675 1024 1612 981 Z
+          M1943 966 Q1976 948 1994 910 L2019 917 2020 977 1966 989 1943 980 Z"/>
+      </g>
+      <g data-region="aperture">
+        <rect class="label" x="1051" y="300" width="344" height="114" rx="34"/>
+        <path class="wire" d="M1209 411 L1321 674"/>
+        <path d="M1286 605 C1356 584 1432 683 1458 817 C1482 954 1448 1044 1382 1065 C1314 1084 1232 991 1204 857 C1177 722 1213 628 1286 605 Z"/>
+      </g>
+
+      <g data-region="intent">
+        <rect class="label" x="796" y="647" width="342" height="184" rx="36" transform="rotate(-6 967 739)"/>
+        <path d="M-16 966 L1191 790 Q1190 853 1217 903 L-16 1103 Z"/>
+      </g>
+      <g data-region="execution">
+        <rect class="label" x="1005" y="1263" width="461" height="126" rx="36"/>
+        <path class="wire" d="M1459 1322 L1589 1118"/>
+        <path d="M1510 1080 L1715 1046 1723 1065 1731 1043 1924 1006 1939 1032 1945 1005 2118 971 2151 996 Q2100 1082 1981 1096 L1492 1174 Z"/>
+      </g>
+      <g data-region="selection">
+        <rect class="label" x="2057" y="1169" width="400" height="122" rx="34"/>
+        <path class="wire" d="M2070 1188 L1913 931"/>
+        <path d="M2011 874 L2042 882 2006 798 C1961 679 1760 676 1749 838 C1740 1007 1968 1033 2011 874 Z"/>
+      </g>
+      <g data-region="governed">
+        <rect class="label" x="2198" y="381" width="388" height="185" rx="36"/>
+        <path d="M2236 592 L2405 565 2541 608 2535 816 2375 849 2231 799 Z"/>
+      </g>
+
+          </svg>
+
+    </div>
+    <figcaption>
+      <div class="bar">
+        <button class="surface-disclosure-trigger" id="ch-explore" type="button" hidden aria-expanded="false" aria-controls="ch-topics">
+          <span class="surface-disclosure-label">Explore the chamber</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span>
+        </button>
+        <span class="barTitle" id="ch-caption">Explore the chamber</span>
+        <span class="context"><span class="cue" hidden>Choose a label or object</span><span class="example">Worked example <span aria-hidden="true">&gt;&gt;</span> Open studios</span></span>
+        <button id="ch-full" type="button" hidden class="surface-text-link" aria-haspopup="dialog">Full size<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></button>
+      </div>
+      <div id="ch-topics" role="group" aria-label="Chamber topics" hidden></div>
+      <div id="ch-announce" class="sr" role="status" aria-atomic="true"></div>
+      <section hidden class="surface-panel insight" id="ch-panel" aria-labelledby="ch-topic-title">
+        <div class="head">
+           <h3 id="ch-topic-title"></h3>
+           <button id="ch-close" class="surface-action" type="button" aria-label="Close explanation" title="Close">
+             <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3 13 13M13 3 3 13"/></svg>
+           </button>
+        </div>
+        <div class="content"></div>
+      </section>
+      <div class="glass">
+        <section id="prompt" class="surface-panel" aria-labelledby="prompt-title">
+          <div>
+            <h3 id="prompt-title">Three lines. Six posters.</h3>
+            <p>A gallery needs a sign for tonight’s open studios. Use each line once. Change only the order.</p>
+          </div>
+          <div>
+            <p class="lines">{lines}</p>
+            <p>Which sign would you put in the window? What would you want someone walking past to notice first?</p>
+          </div>
+        </section>
+        <section class="surface-panel" id="try" hidden aria-label="Open studios posters">
+          <div class="rule-line">
+            <button type="button" id="rule" role="switch" aria-checked="false" aria-describedby="count" aria-controls="posters"><span class="track" aria-hidden="true"></span>Put TONIGHT first</button>
+            <span id="count">6 of 6 signs</span>
+            <span id="lesson">Any line can come first.</span>
+          </div>
+          <div class="bottom-links"><button class="surface-text-link return" type="button">Back to image</button></div>
+        </section>
+      </div>
+      <div id="ch-fallback">
+        <details data-key="intent">
+          <summary>Source of Intent</summary>
+          <div class="answer"><h4>What should a passerby understand?</h4>
+            <p>The gallery director wants passersby to realize they can visit tonight. That purpose gives the curator a way to judge the signs.</p>
+            <div class="read"></div>
+          </div>
+        </details>
+        <details data-key="aperture">
+          <summary>Aperture</summary>
+          <div class="answer"><h4>What does the brief leave open?</h4>
+            <p>Use each of the three lines once. Keep the type, size and wording of each line fixed. Only the order can change.</p>
+            <p>The aperture is the room the brief leaves for variation. Let the lines trade places and you get six arrangements. Fix the first line and you get two.</p>
+            <p class="static">Put TONIGHT first. In Variance, compare the two signs that still fit. Narrowing the possibilities still leaves a choice.</p>
+            <div class="read"><a class="surface-text-link compare" href="#posters">Compare signs</a></div>
+          </div>
+        </details>
+        <details data-key="discretion">
+          <summary>Discretion</summary>
+          <div class="answer"><h4>Who can change what?</h4>
+            <p>A director can tighten the brief. A designer can flag a weak reading. Only the authorized curator can settle the choice.</p>
+            <div class="read"></div>
+          </div>
+        </details>
+        <details data-key="execution">
+          <summary>Realization</summary>
+          <div class="answer"><h4>How do the signs get made?</h4>
+            <p>Take each permitted first line in turn. Set the other two beneath it, then swap them. This simple rule produces every candidate without judging any of them.</p>
+            <p class="current"></p>
+            <div class="read"></div>
+          </div>
+        </details>
+        <details data-key="variance">
+          <summary>Variance</summary>
+          <div class="answer"><h4>What changes when the order changes?</h4>
+            <p>Read each sign as you walk past the window. Which piece of information do you notice first?</p>
+            <div class="read"><a class="surface-text-link compare" href="#posters">Compare signs</a></div>
+          </div>
+          <ol id="posters" role="list" aria-label="Six possible signs">{posters}</ol>
+        </details>
+        <details data-key="selection">
+          <summary>Selection</summary>
+          <div class="answer"><h4>Which sign belongs in the window?</h4>
+            <div class="chosen">{choice}
+              <p>The curator chooses this sign. <strong>TONIGHT</strong> signals urgency, <strong>OPEN STUDIOS</strong> extends the invitation, and <strong>6–9 PM</strong> gives the hours.</p>
+            </div>
+            <div class="read"></div>
+          </div>
+        </details>
+        <details data-key="governed">
+          <summary>Governed Result</summary>
+          <div class="answer"><h4>Who approved this version, and for what?</h4>
+            <p>The director approves the chosen sign for tonight’s gallery window. The gallery saves the layout, the approver’s name, the date and the permitted use. A permanent sign needs its own decision.</p>
+            <div class="read"></div>
+          </div>
+        </details>
+      </div>
+    </figcaption>
+  </figure>
+  <p class="ch-next">Worked example <span aria-hidden="true">//</span> <a class="surface-text-link" href="read/examples/system-ASK-bounded-generativity.html">How ASK uses bounded generativity</a></p>
+</section>
