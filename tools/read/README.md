@@ -2,14 +2,22 @@
 
 `read_gen.py` builds the site. It copies `docs/` as authored, except `docs/vercel.json`, hidden directories and symlinked directories, and adds the pages it generates:
 
-- the method-ASK home page at the site root, `index.html`, with its text and destinations from the `home` block of `declared.json`;
+- the method-ASK home page at the site root, `index.html`, with its introduction and directory from the `home` block of `declared.json` and a bounded generativity exercise from `chamber/`;
 - under `read/`, the reading pages generated from the repository's Markdown: one page per declared document, worked example and record, one read-only source view per declared source file, and a documents index.
 
 The Markdown and the source files stay the only source. The generated pages are build output: they are written to the directory the build is given, never into `docs/`, and never committed. Editing a Markdown file is enough to change its page at the next build, with two exceptions, both of which need `declared.json` changed in the same commit: a new blockquote needs a declared role, and changing the opening words of a declared passage or block needs its declaration changed to match. Until then the build fails and nothing new is deployed.
 
-The pages are static files. Each loads same-site stylesheets, fonts, icons and two scripts, `surface-shell.js` and `surface-document-overflow.js`; the shell script builds the responsive navigation panel from the page's own markup. No content is generated or fetched at runtime, and the site runs no server-side code.
+The pages are static files. Each generated page loads same-site stylesheets, fonts, icons and the shared scripts `surface-shell.js` and `surface-document-overflow.js`. The shell script builds the responsive navigation panel from the page's own markup. The home page also loads the chamber script. The site runs no server-side code.
 
 GitHub stays the source of record. Every reading page and source view links its file on GitHub at `main` and its raw file. The raw `/…md` and `.js` routes under the site are unchanged, and so are the diagram pages and their assets, which the build copies byte for byte.
+
+## The home page exercise
+
+The jump link in the introduction points to `#chamber` after the directory. The seven native disclosures in [section.html](chamber/section.html) contain the topic copy. The build renders all six permutations of the three sign lines and the curator’s choice. The script moves the same answers into the interactive panel. With scripting disabled, open Variance to see all six signs and Selection to see the chosen sign.
+
+The example follows [bounded generativity](../../docs/bounded-generativity.md). Revisit the example if the rules for discretion, selection or permitted use change. The final link leads to [the practice example](../../examples/system-ASK-bounded-generativity.md).
+
+The home page alone loads the files in [docs/_chamber/](../../docs/_chamber/). The PNG comes from [pipeline](https://github.com/apexSolarKiss/pipeline) and stays intact. The build inlines [the lettering](chamber/labels.svg) over it. Both the lettering masks and the interactive regions register to that exact image, so the build checks its digest. The [full-size view](chamber/dialog.html) uses the same image and lettering. The page uses the existing method fonts and design system files.
 
 ## The front door
 
@@ -63,7 +71,8 @@ Each successful build prints a digest of the composed tree. Identical inputs giv
 The build renders every page in memory first. It publishes nothing when any of these fails:
 
 **The declaration.**
-- `declared.json` is malformed: a path not normalized, with a `..` segment, or outside its place; two outputs on one path; a passage or block declaration on a file that is not rendered; a link preview missing a key, with an origin that is not a bare lowercase `https` origin, with an `addresses` entry that is not the declared front door or not a directory address, or with an image that is missing, not served, not a PNG, smaller than 1200 × 627, or 5 MiB or larger; or a home page without its description, lede and routes, or with a route that lacks a label or support copy, or is neither a site path nor an `https` URL.
+- `declared.json` is malformed: a path not normalized, with a `..` segment, or outside its place; two outputs on one path; a passage or block declaration on a file that is not rendered; a link preview missing a key, with an origin that is not a bare lowercase `https` origin, with an `addresses` entry that is not the declared front door or not a directory address, or with an image that is missing, not served, not a PNG, smaller than 1200 × 627, or 5 MiB or larger; or a home page without its description, lede, chamber jump label and routes, or with a route that lacks a label or support copy, or is neither a site path nor an `https` URL.
+- A chamber template or its lettering is missing, or the PNG differs from the image the lettering masks cover.
 - `docs/read/` exists in the source tree.
 - A Markdown file under `docs/`, `examples/` or the repository root has no declared place: rendered, a redirect, or held with a reason.
 
@@ -106,7 +115,7 @@ Only then does the staging tree become `--out`.
 - `source_views` — the source files the front door's source actions open;
 - `site_exclude` — authored files under `docs/` that are configuration, not site: `docs/vercel.json`;
 - `link_preview` — the site's public origin and name, and its social image, a site path, with that image's alt text. Every generated page's head names its canonical address on that origin, a directory's `index.html` by its directory, and carries Open Graph and Twitter large-image card metadata for the image, with the page's own title and description. The build reads the image's type and dimensions from the PNG itself. An optional `addresses` object maps a front door to the public address a deployment rewrite serves it at, a directory address such as `styleguide/`. The authored front door carries the same set in its own head, which the build checks;
-- `home` — the home page's description, lede and routes, each route a label, a destination (a site path, or an `https` URL) and its support copy, in the order the page shows them;
+- `home` — the home page's description, lede, chamber jump label and routes, each route a label, a destination (a site path, or an `https` URL) and its support copy, in the order the page shows them;
 - `utilities` — optional: routes outside the repository's own tree that the navigation panel's utilities carry before the repository link, in order, each a label and an https URL. Here they are design-system-ASK and design, the A-S-K.studio design gateway, both peers of this repository under apex solar kiss. Without the key, nothing is added before the repository link;
 - `passages` — the role of each blockquote.
 - `blocks` — the shape of each structured preformatted block.

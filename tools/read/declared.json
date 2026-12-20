@@ -10,6 +10,7 @@
   "home": {
     "description": "method-ASK // the method for designing systems that build systems: doctrine, worked examples and illustrative diagrams.",
     "lede": "The methodology layer for the ASK family of projects: the cross-project method for designing systems that build systems, as doctrine, worked examples and illustrative diagrams. This site is built from the repository, which stays the source of record.",
+    "chamber_jump": "Try bounded generativity with a gallery sign",
     "routes": [
       {"label": "the method", "href": "read/method.html", "support": "The primary method articulation: the moves, disciplines and workflow shape of designing systems that build systems."},
       {"label": "documents", "href": "read/index.html", "support": "The doctrine, the worked examples and the figure sources, rendered from this repository. Each page links GitHub and its raw file."},

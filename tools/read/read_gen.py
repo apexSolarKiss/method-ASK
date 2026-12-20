@@ -6,11 +6,11 @@ root (index.html) and read/: one reading page per declared document, worked
 example and record, one read-only source view per declared source file, and a
 documents index, all generated from tools/read/declared.json at build time. The
 generated pages are build output. They are never committed.
-They are static files: each loads same-site stylesheets, fonts, icons and two
-scripts, one of which builds the responsive navigation panel from the page's own
-markup. No content is generated or fetched at runtime. Each generated page's head
-also names its canonical address on the declared origin and carries link-preview
-metadata (Open Graph, and a Twitter large-image card) for the declared social
+They are static files. Each uses same-site stylesheets, fonts, icons and scripts.
+The shell builds the responsive navigation panel from the page's markup. The
+home page also enhances a gallery sign exercise built from tools/read/chamber/.
+Each generated page's head names its canonical address on the declared origin
+and carries link-preview metadata (Open Graph, and a Twitter large-image card) for the declared social
 image, whose media type and dimensions the build reads from the file itself. The
 authored front door carries the same set in its own head, which the build checks.
 
@@ -77,6 +77,7 @@ import struct
 import sys
 import tempfile
 from html.parser import HTMLParser
+from itertools import permutations
 from urllib.parse import quote, unquote, urlsplit
 
 PIN = (("markdown-it-py", "markdown_it", "4.2.0"), ("mdit-py-plugins", "mdit_py_plugins", "0.6.1"), ("mdurl", "mdurl", "0.1.2"))
@@ -413,6 +414,16 @@ def config_problems(tree):
     home = cfg.get("home") or {}
     if not home.get("description") or not home.get("lede") or not home.get("routes"):
         out.append("STRUCTURE-HOME  the home page declares its description, its lede and its routes")
+    if not isinstance(home.get("chamber_jump"), str) or not home["chamber_jump"].strip():
+        out.append("STRUCTURE-HOME  the home page declares its chamber jump label")
+    for name in ("section.html", "labels.svg", "dialog.html"):
+        if not tree.exists("tools/read/chamber/" + name):
+            out.append("STRUCTURE-HOME  missing chamber source: " + name)
+    # The masks cover raster lettering pixel by pixel. Same dimensions alone would not guarantee registration.
+    artwork = "docs/_chamber/intent-to-governed-asset.png"
+    digest = "c662c6bd08a2f7595af9ed51c6bbd187e1f7086d2d8b117660bc60e6befd5715"
+    if not tree.exists(artwork) or sha256(tree.read_bytes(artwork)) != digest:
+        out.append("STRUCTURE-HOME  %s: the illustration must match the chamber lettering and regions" % artwork)
     for r in home.get("routes", []):
         href = r.get("href", "")
         if not r.get("label") or not r.get("support"):
@@ -1314,7 +1325,7 @@ def front_door_preview_problems(tree, fd, image_path):
     return out
 
 
-def head_block(tree, page, title, description, css, metas):
+def head_block(tree, page, title, description, css, metas, after_style=""):
     meta_lines = "".join('<meta name="%s" content="%s">\n' % (esc(k), esc(v)) for k, v in metas)
     links = "".join('<link rel="stylesheet" href="%s">\n' % esc(tree.rel(page, s)) for s in STYLESHEETS)
     return ("<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n"
@@ -1327,9 +1338,9 @@ def head_block(tree, page, title, description, css, metas):
             "<link rel=\"icon\" type=\"image/svg+xml\" href=\"%s\">\n"
             "<link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"%s\">\n"
             "<link rel=\"apple-touch-icon\" href=\"%s\">\n"
-            "%s<style>%s</style>\n</head>\n") % (
+            "%s<style>%s</style>\n%s</head>\n") % (
         esc(title), esc(description), preview_block(tree, page, title, description), PAGE_FORMAT, meta_lines,
-        tree.rel(page, "favicon.svg"), tree.rel(page, "favicon-32.png"), tree.rel(page, "apple-touch-icon.png"), links, css)
+        tree.rel(page, "favicon.svg"), tree.rel(page, "favicon-32.png"), tree.rel(page, "apple-touch-icon.png"), links, css, after_style)
 
 
 def shell_open(tree, page, crumb_tail, lede=""):
@@ -1371,12 +1382,12 @@ def off_path(tree):
             + [action("https://github.com/" + tree.cfg["repo"], "repository", external=True)])
 
 
-def shell_close(tree, page, footer_actions, nav_local, nav_utilities):
+def shell_close(tree, page, footer_actions, nav_local, nav_utilities, after_scripts=""):
     return ("  </main>\n\n  <footer class=\"surface-footer\">\n    %s\n  </footer>\n\n"
             "  <template class=\"surface-nav-source\">\n    <ul class=\"surface-nav-local\">\n%s    </ul>\n"
-            "    <p class=\"surface-nav-utilities\">\n      %s\n    </p>\n  </template>\n\n</div>\n%s</body>\n</html>\n") % (
+            "    <p class=\"surface-nav-utilities\">\n      %s\n    </p>\n  </template>\n\n</div>\n%s%s</body>\n</html>\n") % (
         "\n    ".join(footer_actions), nav_local, "\n      ".join(nav_utilities),
-        "".join('<script src="%s"></script>\n' % esc(tree.rel(page, s)) for s in SCRIPTS))
+        "".join('<script src="%s"></script>\n' % esc(tree.rel(page, s)) for s in SCRIPTS), after_scripts)
 
 
 def crumb(tree, page, label):
@@ -1592,10 +1603,24 @@ def render_index(tree, report):
     return doc
 
 
+def render_chamber(tree):
+    """Render the six signs and the curator's choice even when scripting is unavailable."""
+    lines = ("OPEN STUDIOS", "TONIGHT", "6–9 PM")
+
+    def sign(order):
+        words = " / ".join(lines[i] for i in order)
+        spans = "".join('<span aria-hidden="true" class="type-%d">%s</span>' % (i, lines[i]) for i in order)
+        return '<div class="poster" role="img" aria-label="%s">%s</div>' % (words, spans)
+
+    posters = "".join('<li data-first="%s">%s</li>' % (lines[order[0]], sign(order))
+                      for order in permutations(range(len(lines))))
+    template = tree.read_bytes("tools/read/chamber/section.html").decode("utf-8")
+    return template.format(labels=tree.read_bytes("tools/read/chamber/labels.svg").decode("utf-8"),
+                           lines=" <span>·</span> ".join(lines), posters=posters, choice=sign((1, 0, 2)))
+
+
 def render_home(tree):
-    """The method-ASK home page, at the site root: a short introduction, then one full-panel card per declared
-    route, in declared order. Its text and destinations are declared.json's home block; a local route is a site
-    path and is linked relative to the page, and an external route opens in a new tab."""
+    """The declared introduction and route cards, in order, followed by the bounded generativity exercise."""
     cfg = tree.cfg
     home = cfg["home"]
     page = tree.home_path()
@@ -1608,15 +1633,20 @@ def render_home(tree):
                      % (esc(href), ' target="_blank" rel="noopener"' if external else "", esc(r["label"]), esc(r["support"])))
         if not external:
             local.append('          <li><a href="%s">%s</a></li>\n' % (esc(href), esc(r["label"])))
-    doc = head_block(tree, page, "method-ASK", home["description"], LOCAL_CSS + CHROME_CSS + INDEX_CSS + HOME_CSS, [])
-    doc += shell_open(tree, page, None, '      <p class="surface-lede">%s</p>\n' % esc(home["lede"]))
+    doc = head_block(tree, page, "method-ASK", home["description"], LOCAL_CSS + CHROME_CSS + INDEX_CSS + HOME_CSS, [],
+                     after_style='<link rel="stylesheet" href="_chamber/chamber.css">\n')
+    intro = ('      <p class="surface-lede">%s</p>\n'
+             '      <p class="surface-lede ch-jump"><a class="surface-text-link" href="#chamber">%s</a></p>\n'
+             % (esc(home["lede"]), esc(home["chamber_jump"])))
+    doc += shell_open(tree, page, None, intro)
     doc += '<div class="doc-cards">\n' + "\n".join(cards) + "\n</div>\n"
+    doc += render_chamber(tree)
     repo = "https://github.com/" + cfg["repo"]
     doc += shell_close(
         tree, page,
         [action(repo, "repository", external=True), action("https://a-s-k.studio/", "A-S-K.studio", external=True)],
         "      <li data-surface-nav-current>\n        <ul>\n" + "".join(local) + "        </ul>\n      </li>\n",
-        off_path(tree))
+        off_path(tree), after_scripts=tree.read_bytes("tools/read/chamber/dialog.html").decode("utf-8"))
     return doc
 
 
